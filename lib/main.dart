@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'telas/aulas_tela.dart';
 import 'telas/disponibilidade_tela.dart';
 
+
 void main() {
   runApp(const MyApp());
 }
@@ -54,6 +55,7 @@ class _PaginaPrincipalState extends State<PaginaPrincipal> {
   static const List<Widget> _telas = <Widget>[
     AulasTela(),
     DisponibilidadeTela(),
+  
   ];
 
   void _aoTocarNaAba(int indice) {
@@ -88,17 +90,17 @@ class _PaginaPrincipalState extends State<PaginaPrincipal> {
           ),
           onTap: _aoTocarNaAba,
           items: const <BottomNavigationBarItem>[
-            BottomNavigationBarItem(
-              icon: Icon(Icons.directions_car_outlined),
-              activeIcon: Icon(Icons.directions_car),
-              label: 'Aulas',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.calendar_month_outlined),
-              activeIcon: Icon(Icons.calendar_month),
-              label: 'Horários',
-            ),
-          ],
+  BottomNavigationBarItem(
+    icon: Icon(Icons.directions_car_outlined),
+    activeIcon: Icon(Icons.directions_car),
+    label: 'Aulas',
+  ),
+  BottomNavigationBarItem(
+    icon: Icon(Icons.calendar_month_outlined),
+    activeIcon: Icon(Icons.calendar_month),
+    label: 'Disponibilidade',
+  ),
+],
         ),
       ),
     );
